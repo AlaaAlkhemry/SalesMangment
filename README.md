@@ -1,0 +1,1 @@
+A simple Sales Management System built with HTML, CSS, and JavaScript that allows users to create, update, delete, and search products while calculating total prices automatically using price, taxes, ads, and discount. Data is stored locally using Local Storage.
